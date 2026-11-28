@@ -297,7 +297,7 @@ with st.sidebar:
     st.divider()
     st.markdown("**Ficha del Proyecto (INC-2505)**")
     st.markdown(f"""
-    - **Muestra real:** `{len(df_obs)}` noches medidas
+    - **Muestra real:** `{df_raw['horas_sueno_total'].notna().sum()}` noches medidas
     - **Registros totales:** `{len(df_clean)}` días analizados
     - **Dispositivo:** Huawei Band 10
     - **Periodo:** Feb – Sep 2026
